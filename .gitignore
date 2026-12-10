@@ -1,0 +1,28 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+#More Files
+prompt.txt
+Night_Watch_Problem_Statement.pdf
+Night_Watch_Rule_Language.pdf
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
